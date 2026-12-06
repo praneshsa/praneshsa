@@ -14,11 +14,11 @@ I build database-driven Java applications using **Core Java, JDBC, Hibernate ORM
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,SpringBoot,python,mysql,hibernate,html,css,js,react,git,github,idea,eclipse,vscode" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=java,springboot,servlet,python,mysql,hibernate,html,css,js,react,git,github,idea,eclipse,vscode" alt="Tech stack icons" />
 </p>
 
 - **Languages:** Java, SQL, Python
-- **Java:** Core Java, Java8, OOP, Collections Framework, JDBC, Hibernate ORM
+- **Java:** Core Java, Java8, OOP, Collections Framework, JDBC, Hibernate ORM , Servlet , SpringBoot
 - **Database:** MySQL, SQL Joins, CRUD Operations
 - **Web:** HTML5, CSS3, JavaScript, ReactJS
 - **Tools:** Git, GitHub, IntelliJ IDEA, Eclipse, VS Code
